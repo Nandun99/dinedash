@@ -71,16 +71,16 @@ public class Order {
     @Column(name = "delivery_address", nullable = false)
     private String deliveryAddress;
 
-    @Column(name = "dropoff_lat", nullable = false)
+    @Column(name = "dropoff_lat", nullable = false, columnDefinition = "NUMBER(9,6)")
     private double dropoffLat;
 
-    @Column(name = "dropoff_lng", nullable = false)
+    @Column(name = "dropoff_lng", nullable = false, columnDefinition = "NUMBER(9,6)")
     private double dropoffLng;
 
-    @Column(name = "pickup_lat", nullable = false)
+    @Column(name = "pickup_lat", nullable = false, columnDefinition = "NUMBER(9,6)")
     private double pickupLat;
 
-    @Column(name = "pickup_lng", nullable = false)
+    @Column(name = "pickup_lng", nullable = false, columnDefinition = "NUMBER(9,6)")
     private double pickupLng;
 
     private String notes;
