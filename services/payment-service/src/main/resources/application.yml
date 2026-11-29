@@ -16,6 +16,9 @@ spring:
       hibernate:
         jdbc:
           time_zone: UTC
+        # Flyway creates plain TIMESTAMP columns; without this Hibernate reads Instant as TIMESTAMP WITH TIME ZONE (ORA-18716)
+        type:
+          preferred_instant_jdbc_type: TIMESTAMP
   flyway:
     enabled: true
     locations: classpath:db/migration
